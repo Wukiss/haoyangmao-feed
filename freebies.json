@@ -109,23 +109,41 @@
       "title": "网易云音乐 12 月黑胶会员 1–7 天免费领（邀请官口令）"
     },
     {
+      "carrier": "不限",
+      "category": "AI额度",
+      "claim_method": "iPhone 浏览器打开官网注册新账号，选免费版（¥0）领取 1000 Credit",
+      "claim_url": "https://maas.antdigital.com/pricing",
+      "cost": "0元",
+      "deadline": null,
       "id": "antdigital-maas-20261219",
-      "title": "蚂蚁数科大模型平台新客免费版：1000 Credit",
+      "needs_card": false,
+      "notes": "官网口径约2000次对话/48张高清图/10秒视频；线报称邀请注册另送2000积分，未核实、未用邀请链接；额度到期清零",
+      "published_at": "2026-12-19",
+      "score": 70,
       "source": "线报酷 / 蚂蚁数科官网",
       "source_url": "https://new.xianbao.fun/kuan/7809172.html",
-      "claim_url": "https://maas.antdigital.com/pricing",
-      "category": "AI额度",
-      "published_at": "2026-12-19",
-      "deadline": null,
-      "cost": "0元",
-      "needs_card": false,
-      "carrier": "不限",
-      "claim_method": "iPhone 浏览器打开官网注册新账号，选免费版（¥0）领取 1000 Credit",
-      "threshold": "新客限1次；注册是否需绑卡未核实，遇绑卡即停",
-      "score": 70,
       "status": "观察",
-      "notes": "官网口径约2000次对话/48张高清图/10秒视频；线报称邀请注册另送2000积分，未核实、未用邀请链接；额度到期清零"
+      "threshold": "新客限1次；注册是否需绑卡未核实，遇绑卡即停",
+      "title": "蚂蚁数科大模型平台新客免费版：1000 Credit"
+    },
+    {
+      "carrier": "不限",
+      "category": "其他",
+      "claim_method": "点兑换链接，或 App Store 右上角头像→兑换充值卡或代码，输入 V2EXFEATHER",
+      "claim_url": "https://apps.apple.com/redeem?ctx=offercodes&id=6801997805&code=V2EXFEATHER",
+      "cost": "0元",
+      "deadline": "2026-12-31",
+      "id": "qingqing-pro-20261220",
+      "needs_card": false,
+      "notes": "通用码不用抢；开发者发布，楼内多名用户确认已领取；全程本地、无账号，买断不订阅",
+      "published_at": "2026-12-18",
+      "score": 85,
+      "source": "V2EX",
+      "source_url": "https://www.v2ex.com/t/1265605",
+      "status": "可领",
+      "threshold": "只对没买过 Pro 的 Apple ID 有效，每个 Apple ID 一次",
+      "title": "iOS 相册清理 App「轻轻」Pro 终身版通用兑换码"
     }
   ],
-  "updated_at": "2026-12-19T08:00:00+08:00"
+  "updated_at": "2026-12-20T08:00:00+08:00"
 }
