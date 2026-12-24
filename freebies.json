@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:00:00+08:00",
+  "updated_at": "2026-12-25T08:00:00+08:00",
   "items": [
     {
       "carrier": "移动",
@@ -146,40 +146,40 @@
       "notes": "优惠期后不自动续期；确认页不是0元就停，不要付款"
     },
     {
-      "id": "gphotos-frame-20261224",
-      "title": "Google Photos Frame 终身版限免码 CHRISTMASLAUNCH",
-      "source": "Keenable 补搜 / 海外优惠站",
-      "source_url": "https://www.ozbargain.com.au/node/989001",
-      "claim_url": "https://apps.apple.com/redeem?ctx=offercodes&id=6840594619&code=CHRISTMASLAUNCH",
+      "id": "keepone-pro-20261225",
+      "title": "「留一张」KeepOne Pro 终身版兑换码（20枚，先到先得）",
+      "source": "V2EX",
+      "source_url": "https://www.v2ex.com/t/1267263",
+      "claim_url": "https://apps.apple.com/app/id6844868695",
       "category": "会员",
-      "published_at": "2026-12-16",
-      "deadline": "2026-12-25",
+      "published_at": "2026-12-24",
+      "deadline": null,
       "cost": "0元",
       "needs_card": false,
       "carrier": "不限",
-      "claim_method": "iPhone 点兑换链接，在 App Store 确认 0 元后完成兑换（国区可下，终身版原价 ¥68）",
-      "threshold": "兑换需 iOS 16.3+；名额有限可能提前领完；使用需 Google Photos 共享相册链接",
-      "score": 72,
+      "claim_method": "国区 App Store 下载「留一张」，再到 App Store 头像→兑换充值卡或代码，逐个试原帖20枚码（建议从靠后序号试起）",
+      "threshold": "仅20枚，12月24日下午发布，剩余未核实，可能已领完；国区可下",
+      "score": 66,
       "status": "观察",
-      "notes": "确认页不是0元就停，不要付款；日常使用频率低，有旧 iPad 当相框最值"
+      "notes": "Pro终身原价¥18；确认页不是0元就停，不要付款"
     },
     {
-      "id": "cm-lingxi-20261224",
-      "title": "中国移动灵犀口令周四场：随机 0.5–9 元话费券（今日 10:00）",
-      "source": "什么值得买 / LINUX DO",
-      "source_url": "https://post.smzdm.com/p/a3mrzz3d/",
-      "claim_url": "",
-      "category": "话费",
-      "published_at": "2026-12-20",
-      "deadline": "2026-12-24",
+      "id": "onlyscans-pro-20261225",
+      "title": "OnlyScans PDF扫描 Pro 内购限免兑换码 HAPPYONLYSCANS2027",
+      "source": "什么值得买",
+      "source_url": "https://post.smzdm.com/talk/p/a6zz324g",
+      "claim_url": "https://apps.apple.com/redeem?id=6784306888&code=HAPPYONLYSCANS2027",
+      "category": "会员",
+      "published_at": "2026-12-24",
+      "deadline": null,
       "cost": "0元",
       "needs_card": false,
-      "carrier": "移动",
-      "claim_method": "今日 10:00 后打开中国移动 App 底部 AI灵犀，发送顶部当期口令领取",
-      "threshold": "移动用户；每周二/四 10:00 场，口令当天有效",
-      "score": 68,
+      "carrier": "不限",
+      "claim_method": "iPhone点兑换链接，确认页0元再完成；或先下载App再兑换",
+      "threshold": "需iOS 18.0+；兑换时长/剩余名额未核实，限免随时结束",
+      "score": 64,
       "status": "观察",
-      "notes": "多为充值加赠券（需充值才用、非0元）；只有直充兑换券算0元薅，加赠券等真要充值时再用"
+      "notes": "App Store核实本体免费、Pro终身$9.99；确认页不是0元就停，不要付款"
     }
   ]
 }
