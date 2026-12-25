@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:00:00+08:00",
+  "updated_at": "2026-12-26T08:00:00+08:00",
   "items": [
     {
       "carrier": "移动",
@@ -180,6 +180,42 @@
       "score": 64,
       "status": "观察",
       "notes": "App Store核实本体免费、Pro终身$9.99；确认页不是0元就停，不要付款"
+    },
+    {
+      "id": "cm-xingdongri-20261226",
+      "title": "中国移动星动日（12月26–28日）：银卡及以上16选1，含视频会员",
+      "source": "什么值得买",
+      "source_url": "https://post.smzdm.com/p/agggmzod",
+      "claim_url": "",
+      "category": "会员",
+      "published_at": "2026-12-25",
+      "deadline": "2026-12-28",
+      "cost": "0元",
+      "needs_card": false,
+      "carrier": "移动",
+      "claim_method": "中国移动 App 内搜索“星动日”进入活动页，16选1领取；顺手搜“网龄”查网龄成长礼（部分地区本期至12月31日）",
+      "threshold": "移动银卡及以上；各省上架内容不同，资格以 App 页面显示为准，未核实",
+      "score": 70,
+      "status": "观察",
+      "notes": "每月26–28日窗口，今天开始；页面没显示多为档位不符合，不要纠结"
+    },
+    {
+      "id": "three-routes-pro-20261226",
+      "title": "Three Routes 路线规划终身 Pro 免费领（至12月31日）",
+      "source": "App Store / 开发者官网",
+      "source_url": "https://goodfive.co.uk/apps/three-routes/",
+      "claim_url": "https://apps.apple.com/cn/app/three-routes-%E8%B7%91%E6%AD%A5%E8%B7%AF%E7%BA%BF-%E9%AA%91%E8%A1%8C-%E5%BE%92%E6%AD%A5/id6823810305",
+      "category": "会员",
+      "published_at": "2026-12-16",
+      "deadline": "2026-12-31",
+      "cost": "0元",
+      "needs_card": false,
+      "carrier": "不限",
+      "claim_method": "国区 App Store 下载 Three Routes，打开 App 内 Pro 购买页选 Lifetime Pro，确认页显示0元再确认",
+      "threshold": "需 iOS 17+；国区可下载（Keenable核实），国区内购0元未直接核实、美区已核实$0.00；部分功能需 iOS 26.4+",
+      "score": 66,
+      "status": "观察",
+      "notes": "跑步/徒步/骑行路线规划；中国大陆离线地图不支持，日常频率低；确认页不是0元就停，不要付款"
     }
   ]
 }
