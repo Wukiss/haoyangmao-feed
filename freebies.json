@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:00:00+08:00",
+  "updated_at": "2026-12-27T08:00:00+08:00",
   "items": [
     {
       "carrier": "移动",
@@ -216,6 +216,42 @@
       "score": 66,
       "status": "观察",
       "notes": "跑步/徒步/骑行路线规划；中国大陆离线地图不支持，日常频率低；确认页不是0元就停，不要付款"
+    },
+    {
+      "id": "cloudshots-pro-20261227",
+      "title": "CloudShots 截屏管理 Pro 终身版兑换码 GIFT2512（今天截止）",
+      "source": "OzBargain 开发者帖 / App Store",
+      "source_url": "https://ozbargain.com.au/node/990697",
+      "claim_url": "https://apps.apple.com/cn/app/%E6%88%AA%E5%B1%8F%E5%8E%86%E5%8F%B2-cloudshots/id6776119510?platform=mac",
+      "category": "会员",
+      "published_at": "2026-12-27",
+      "deadline": "2026-12-27",
+      "cost": "0元",
+      "needs_card": false,
+      "carrier": "不限",
+      "claim_method": "国区 App Store 下载 CloudShots（截屏历史），再到 App Store 头像→兑换充值卡或代码，输入 GIFT2512；确认页0元再完成",
+      "threshold": "限2500次先到先得、每个 Apple ID 一次；需 iOS 18+；国区可下已核实",
+      "score": 70,
+      "status": "观察",
+      "notes": "终身版国区 ¥498、无订阅不续费；App 需全部照片权限才能用好，先兑换、别急着授权；确认页不是0元就停"
+    },
+    {
+      "id": "cm-kuanian-20261227",
+      "title": "中国移动灵犀口令「跨年领好券」：0.1元话费兑换券",
+      "source": "LINUX DO 福利区",
+      "source_url": "https://linux.do/t/topic/3435850",
+      "claim_url": "",
+      "category": "话费",
+      "published_at": "2026-12-26",
+      "deadline": null,
+      "cost": "0元",
+      "needs_card": false,
+      "carrier": "移动",
+      "claim_method": "中国移动 App → AI灵犀发送口令「跨年领好券」，领到后在卡券里兑换（需短信验证码）",
+      "threshold": "移动用户；楼内多人实测均为0.1元直充兑换券，另有12月29日9:50提前入场资格；截止未写明",
+      "score": 62,
+      "status": "观察",
+      "notes": "面额小，顺手领；不是充值加赠券"
     }
   ]
 }
