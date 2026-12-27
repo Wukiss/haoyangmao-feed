@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T08:00:00+08:00",
+  "updated_at": "2026-12-28T08:00:00+08:00",
   "items": [
     {
       "carrier": "移动",
@@ -218,24 +218,6 @@
       "notes": "跑步/徒步/骑行路线规划；中国大陆离线地图不支持，日常频率低；确认页不是0元就停，不要付款"
     },
     {
-      "id": "cloudshots-pro-20261227",
-      "title": "CloudShots 截屏管理 Pro 终身版兑换码 GIFT2512（今天截止）",
-      "source": "OzBargain 开发者帖 / App Store",
-      "source_url": "https://ozbargain.com.au/node/990697",
-      "claim_url": "https://apps.apple.com/cn/app/%E6%88%AA%E5%B1%8F%E5%8E%86%E5%8F%B2-cloudshots/id6776119510?platform=mac",
-      "category": "会员",
-      "published_at": "2026-12-27",
-      "deadline": "2026-12-27",
-      "cost": "0元",
-      "needs_card": false,
-      "carrier": "不限",
-      "claim_method": "国区 App Store 下载 CloudShots（截屏历史），再到 App Store 头像→兑换充值卡或代码，输入 GIFT2512；确认页0元再完成",
-      "threshold": "限2500次先到先得、每个 Apple ID 一次；需 iOS 18+；国区可下已核实",
-      "score": 70,
-      "status": "观察",
-      "notes": "终身版国区 ¥498、无订阅不续费；App 需全部照片权限才能用好，先兑换、别急着授权；确认页不是0元就停"
-    },
-    {
       "id": "cm-kuanian-20261227",
       "title": "中国移动灵犀口令「跨年领好券」：0.1元话费兑换券",
       "source": "LINUX DO 福利区",
@@ -252,6 +234,24 @@
       "score": 62,
       "status": "观察",
       "notes": "面额小，顺手领；不是充值加赠券"
+    },
+    {
+      "id": "focusflow-pro-20261228",
+      "title": "心流 FocusFlow Pro 免费领（12月27–30日，领了永久可用）",
+      "source": "App Store 国区页 / 限免监测",
+      "source_url": "https://zw.applecompare.com/free/app/6782065239",
+      "claim_url": "https://apps.apple.com/cn/app/id6782065239",
+      "category": "会员",
+      "published_at": "2026-12-27",
+      "deadline": "2026-12-30",
+      "cost": "0元",
+      "needs_card": false,
+      "carrier": "不限",
+      "claim_method": "国区 App Store 下载心流 FocusFlow，打开 App 内 Pro 购买入口选「心流 Pro」，确认页显示 ¥0.00 再确认",
+      "threshold": "需 iOS 17+；国区可下已核实；无订阅、一次买断，领了永久可用",
+      "score": 82,
+      "status": "可领",
+      "notes": "专注番茄钟（挡分心 App、任务拆小步）；国区内购实查 ¥0.00，首周半价档 ¥52 作参照；确认页不是0元就停，不要付款"
     }
   ]
 }
