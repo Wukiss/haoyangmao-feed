@@ -199,24 +199,6 @@
       "title": "Three Routes 路线规划终身 Pro 免费领（至12月31日）"
     },
     {
-      "carrier": "移动",
-      "category": "话费",
-      "claim_method": "中国移动 App → AI灵犀发送口令「跨年领好券」，领到后在卡券里兑换（需短信验证码）",
-      "claim_url": "",
-      "cost": "0元",
-      "deadline": "2026-12-29",
-      "id": "cm-kuanian-20261227",
-      "needs_card": false,
-      "notes": "12月29日9:50提前入场；至高100元话费券口径，多为充值加赠券，直充兑换券才算0元，不要为加赠券专门充值",
-      "published_at": "2026-12-26",
-      "score": 68,
-      "source": "LINUX DO 福利区",
-      "source_url": "https://linux.do/t/topic/3435850",
-      "status": "可领",
-      "threshold": "移动用户；楼内多人实测均为0.1元直充兑换券，另有12月29日9:50提前入场资格；截止未写明",
-      "title": "中国移动灵犀口令「跨年领好券」：今天9:50提前入场"
-    },
-    {
       "carrier": "不限",
       "category": "其他",
       "claim_method": "国区 App Store 下载长图记，App 内购买入口选「长图记 Pro」，确认页 ¥0.00 再确认",
@@ -235,5 +217,5 @@
       "title": "长图记 Pro 内购限免（录屏拼长图/截图拼接）"
     }
   ],
-  "updated_at": "2026-12-29T08:00:00+08:00"
+  "updated_at": "2026-12-30T08:00:00+08:00"
 }
